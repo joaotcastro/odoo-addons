@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_autodoc_product,autodoc.product user,model_autodoc_product,base.group_user,1,1,1,1
+access_autodoc_category,autodoc.category user,model_autodoc_category,base.group_user,1,1,1,1
+access_autodoc_brand,autodoc.brand user,model_autodoc_brand,base.group_user,1,1,1,1
+access_autodoc_scrape_run,autodoc.scrape.run user,model_autodoc_scrape_run,base.group_user,1,1,1,1
+access_autodoc_scrape_log,autodoc.scrape.log user,model_autodoc_scrape_log,base.group_user,1,1,1,1

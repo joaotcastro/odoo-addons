@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_autodoc_scrape_wizard" model="ir.ui.view">
+        <field name="name">autodoc.scrape.wizard.form</field>
+        <field name="model">autodoc.scrape.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Iniciar Scrape">
+                <group>
+                    <field name="category_ids" widget="many2many_tags"/>
+                    <field name="max_pages"/>
+                </group>
+                <footer>
+                    <button name="action_start" string="Iniciar" type="object" class="oe_highlight"/>
+                    <button string="Cancelar" class="oe_link" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+    <record id="action_autodoc_scrape_wizard" model="ir.actions.act_window">
+        <field name="name">Iniciar Scrape</field>
+        <field name="res_model">autodoc.scrape.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

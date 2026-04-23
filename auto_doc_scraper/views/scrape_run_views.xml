@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_autodoc_scrape_run_tree" model="ir.ui.view">
+        <field name="name">autodoc.scrape.run.list</field>
+        <field name="model">autodoc.scrape.run</field>
+        <field name="arch" type="xml">
+            <list string="Scrape Runs">
+                <field name="name"/><field name="status"/><field name="started_at"/><field name="completed_at"/><field name="products_scraped"/><field name="pages_scraped"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_autodoc_scrape_run_form" model="ir.ui.view">
+        <field name="name">autodoc.scrape.run.form</field>
+        <field name="model">autodoc.scrape.run</field>
+        <field name="arch" type="xml">
+            <form string="Scrape Run">
+                <header>
+                    <button name="action_start_scrape" string="Iniciar" type="object" class="oe_highlight" invisible="status not in ('idle', 'error')"/>
+                    <button name="action_stop_scrape" string="Parar" type="object" invisible="status != 'running'"/>
+                    <field name="status" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <group>
+                        <field name="name"/><field name="status"/><field name="started_at"/><field name="completed_at"/><field name="products_scraped"/><field name="pages_scraped"/><field name="error_message"/><field name="config"/>
+                    </group>
+                    <notebook>
+                        <page string="Logs">
+                            <field name="log_ids">
+                                <list><field name="created_at"/><field name="level"/><field name="message"/></list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

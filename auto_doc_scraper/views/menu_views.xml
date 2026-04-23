@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <menuitem id="menu_autodoc_root" name="Auto-Doc" sequence="10"/>
+    <menuitem id="menu_autodoc_products" name="Produtos" parent="menu_autodoc_root" sequence="1"/>
+    <menuitem id="menu_autodoc_categories" name="Categorias" parent="menu_autodoc_root" sequence="2"/>
+    <menuitem id="menu_autodoc_brands" name="Marcas" parent="menu_autodoc_root" sequence="3"/>
+    <menuitem id="menu_autodoc_scraper" name="Scraper" parent="menu_autodoc_root" sequence="4"/>
+    
+    <record id="action_autodoc_product" model="ir.actions.act_window">
+        <field name="name">Produtos</field>
+        <field name="res_model">autodoc.product</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="action_autodoc_category" model="ir.actions.act_window">
+        <field name="name">Categorias</field>
+        <field name="res_model">autodoc.category</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="action_autodoc_brand" model="ir.actions.act_window">
+        <field name="name">Marcas</field>
+        <field name="res_model">autodoc.brand</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="action_autodoc_scrape_run" model="ir.actions.act_window">
+        <field name="name">Scrape Runs</field>
+        <field name="res_model">autodoc.scrape.run</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    
+    <menuitem id="menu_autodoc_product_action" name="Produtos" parent="menu_autodoc_products" action="action_autodoc_product" sequence="1"/>
+    <menuitem id="menu_autodoc_category_action" name="Categorias" parent="menu_autodoc_categories" action="action_autodoc_category" sequence="1"/>
+    <menuitem id="menu_autodoc_brand_action" name="Marcas" parent="menu_autodoc_brands" action="action_autodoc_brand" sequence="1"/>
+    <menuitem id="menu_autodoc_scrape_run_action" name="Scrape Runs" parent="menu_autodoc_scraper" action="action_autodoc_scrape_run" sequence="1"/>
+</odoo>

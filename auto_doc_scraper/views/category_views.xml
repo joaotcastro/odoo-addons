@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_autodoc_category_tree" model="ir.ui.view">
+        <field name="name">autodoc.category.list</field>
+        <field name="model">autodoc.category</field>
+        <field name="arch" type="xml">
+            <list string="Categorias"><field name="name"/><field name="slug"/><field name="product_count"/></list>
+        </field>
+    </record>
+    <record id="view_autodoc_category_form" model="ir.ui.view">
+        <field name="name">autodoc.category.form</field>
+        <field name="model">autodoc.category</field>
+        <field name="arch" type="xml">
+            <form string="Categoria">
+                <sheet>
+                    <group>
+                        <field name="name"/><field name="slug"/><field name="parent_id"/><field name="product_count"/><field name="active"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

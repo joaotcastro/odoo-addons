@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_autodoc_product_tree" model="ir.ui.view">
+        <field name="name">autodoc.product.list</field>
+        <field name="model">autodoc.product</field>
+        <field name="arch" type="xml">
+            <list string="Produtos">
+                <field name="name"/><field name="sku"/><field name="brand_id"/><field name="category_id"/><field name="price"/><field name="currency"/><field name="availability"/><field name="scraped_at"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_autodoc_product_form" model="ir.ui.view">
+        <field name="name">autodoc.product.form</field>
+        <field name="model">autodoc.product</field>
+        <field name="arch" type="xml">
+            <form string="Produto">
+                <sheet>
+                    <group>
+                        <field name="name"/><field name="slug"/><field name="sku"/><field name="mpn"/><field name="brand_id"/><field name="category_id"/><field name="price"/><field name="currency"/><field name="availability"/><field name="seller"/><field name="source_url"/><field name="image_urls"/><field name="description"/><field name="scraped_at"/><field name="active"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>
